@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aula Bootstrap</title>
+
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">🎵 BTS Store</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Produtos</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Categorias
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Álbuns e CDs</a></li>
+              <li><a class="dropdown-item" href="#">Merchandise</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Lightsticks</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Minha Conta</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Buscar produtos..." aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="https://www.hollywoodreporter.com/wp-content/uploads/2026/03/BTS_comp.jpg?w=2000&h=1126&crop=1"
+          class="d-block w-100" alt="" style="height: 400px; object-fit: cover;">
+      </div>
+      <div class="carousel-item">
+        <img src="https://hitmagazine.com.br/wp-content/uploads/2026/03/site-bangtan-e1774050820736.jpeg"
+          class="d-block w-100" alt="..." style="height: 400px; object-fit: cover;">
+      </div>
+      <div class="carousel-item">
+        <img src="https://recreio.com.br/wp-content/uploads/2026/03/BTS-arirang.jpg" class="d-block w-100" alt="..."
+          style="height: 400px; object-fit: cover;">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div> <br>
+  <div class="container">
+    <div class="row">
+      <div class="col-12 text-center mb-5">
+        <h1 class="display-4 fw-bold">Bem-vindo à BTS Store</h1>
+        <p class="lead text-muted">Encontre os melhores produtos oficiais do BTS. Desde álbuns exclusivos até
+          merchandise premium, temos tudo que você precisa para apoiar seus artistas favoritos. Descubra nossa coleção e
+          faça parte da comunidade ARMY!</p>
+      </div>
+    </div>
+  </div> <br>
+  <div class="container text-center">
+    <div class="row justify-content-center g-3">
+      <div class="col-md-4">
+        <div class="card h-100" style="width: 18rem;">
+          <img
+            src="https://acdn-us.mitiendanube.com/stores/987/955/products/e0vv-_oxeaaoczg1-552cfd18580cec116516360782363678-1024-1024.webp"
+            class="card-img-top" alt="BTS Butter Vinyl">
+          <div class="card-body">
+            <h5 class="card-title">BTS "Butter" Vinyl</h5>
+            <p class="card-text">Edição limitada em vinil com capa exclusiva do single “Butter”. Ideal para
+              colecionadores.</p>
+            <a href="#" class="btn btn-primary">Ver produto</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100" style="width: 18rem;">
+          <img src="https://down-br.img.susercontent.com/file/br-11134207-7r98o-lxvfdf3mgyvm7b" class="card-img-top"
+            alt="BTS Poster Kit">
+          <div class="card-body">
+            <h5 class="card-title">Poster BTS Pop-up</h5>
+            <p class="card-text">Poster oficial BTS com design clean e alta qualidade para decoração de quarto.</p>
+            <a href="#" class="btn btn-primary">Ver produto</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100" style="width: 18rem;">
+          <img
+            src="https://www.keapop.com/cdn/shop/files/bts_e5bf6c82-3345-4712-8b6b-0e75055d847e_jpg.webp?v=1739988771"
+            class="card-img-top" alt="BTS Lightstick">
+          <div class="card-body">
+            <h5 class="card-title">Lightstick Army Bomb</h5>
+            <p class="card-text">Lightstick oficial do fanclub ARMY, com luzes coloridas e modo de sincronização com
+              show.</p>
+            <a href="#" class="btn btn-primary">Ver produto</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <script src="js/bootstrap.bundle.min.js">
+
+  </script>
+</body>
+
+</html>
